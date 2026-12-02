@@ -1,0 +1,5 @@
+java; java -version
+ls; dir
+echo; echo Hello World
+cls; cls
+whoami; whoami
