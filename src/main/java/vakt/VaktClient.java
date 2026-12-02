@@ -26,7 +26,6 @@ public class VaktClient {
             PrintWriter serverOut = new PrintWriter(connection.getOutputStream(), true);
             BufferedReader userIn = new BufferedReader(new InputStreamReader(System.in))
         ) {
-            boolean serverDisconnected = false;
             while (true) {
                 System.out.print("vakt> ");
                 System.out.flush();
